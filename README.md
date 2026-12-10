@@ -4,6 +4,7 @@ Senior Backend Engineer · Go · Distributed Systems · AWS · AI/LLM integratio
 
 7+ years of building production Go services on AWS: commerce and warehouse integrations, worker payout systems, data pipelines and AI-powered backends. Open to remote roles in the US, Australia and worldwide, as full-time, contract or EOR.
 
+- 🌐 [Live site](https://milan604.github.io/engineering-portfolio/)
 - 📄 [Resume (PDF)](assets/Milan_Adhikari_Resume.pdf)
 - 💼 [LinkedIn](https://linkedin.com/in/milan-adhikari-544824167)
 - ✉️ meelantech@gmail.com
