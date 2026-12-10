@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milan Adhikari — Senior Backend Engineer (Go, Distributed Systems, AWS)</title>
+<meta name="description" content="Senior Backend Engineer with 7+ years building production Go services on AWS: integrations, payout systems, data pipelines and AI-powered backends. Open to remote roles.">
+<meta property="og:title" content="Milan Adhikari — Senior Backend Engineer">
+<meta property="og:description" content="Go · Distributed Systems · AWS · AI/LLM integrations. 7+ years shipping production backends. Open to remote roles worldwide.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a44'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='%237dd3fc' font-family='monospace'>MA</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Milan Adhikari","jobTitle":"Senior Backend Engineer","email":"mailto:meelantech@gmail.com",
+ "sameAs":["https://github.com/milan604","https://linkedin.com/in/milan-adhikari-544824167"],
+ "knowsAbout":["Go","Distributed Systems","AWS","PostgreSQL","Microservices","LLM integrations"]}
+</script>
+<style>
+  :root {
+    --bg: #0b1220; --panel: #111a2e; --panel-2: #16223b; --line: #22314f;
+    --text: #e6edf7; --muted: #9fb0c8; --accent: #7dd3fc; --accent-2: #a78bfa; --ok: #6ee7b7;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; font-size: 16px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,18,32,.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-family: var(--mono); color: var(--text); font-weight: 600; }
+  nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
+  nav ul a { color: var(--muted); font-size: 14px; }
+  nav ul a:hover { color: var(--text); text-decoration: none; }
+
+  header.hero { padding: 88px 0 64px; }
+  .kicker { font-family: var(--mono); color: var(--ok); font-size: 14px; margin-bottom: 14px; }
+  .kicker .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); margin-right: 8px; box-shadow: 0 0 0 4px rgba(110,231,183,.15); }
+  h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.08; margin: 0 0 18px; letter-spacing: -1px; }
+  h1 .grad { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { font-size: 19px; color: var(--muted); max-width: 720px; margin: 0 0 28px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--line); color: var(--text); background: var(--panel); }
+  .btn.primary { background: var(--accent); color: #06202e; border-color: var(--accent); }
+  .btn:hover { text-decoration: none; filter: brightness(1.08); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 48px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .stat b { display: block; font-size: 26px; color: var(--text); }
+  .stat span { color: var(--muted); font-size: 13.5px; }
+
+  section { padding: 64px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; margin: 0 0 8px; letter-spacing: -.4px; }
+  h2 .num { font-family: var(--mono); color: var(--accent); font-size: 16px; margin-right: 10px; font-weight: 500; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+
+  .case { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin-bottom: 22px; }
+  .case-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+  .case h3 { margin: 0; font-size: 21px; }
+  .case .when { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .case .org { color: var(--accent); font-weight: 600; margin: 4px 0 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .block h4 { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--accent-2); margin: 0 0 6px; }
+  .block p, .block ul { margin: 0; color: var(--muted); font-size: 15px; }
+  .block ul { padding-left: 18px; }
+  .block li { margin-bottom: 4px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+  .tag { font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted); }
+
+  .arch { font-family: var(--mono); font-size: 12.5px; color: var(--muted); background: #0a1020; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-top: 18px; overflow-x: auto; white-space: pre; line-height: 1.5; }
+  .arch b { color: var(--accent); font-weight: 500; }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .proj { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; }
+  .proj .type { font-family: var(--mono); font-size: 12px; color: var(--accent-2); text-transform: uppercase; letter-spacing: 1px; }
+  .proj h3 { margin: 6px 0 8px; font-size: 19px; }
+  .proj p { color: var(--muted); margin: 0; font-size: 15px; flex: 1; }
+
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .skill { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .skill h3 { margin: 0 0 10px; font-size: 16px; }
+
+  .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
+  .timeline li { position: relative; padding: 0 0 22px 22px; }
+  .timeline li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .timeline .t { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .timeline .r { font-weight: 600; }
+
+  .contact { background: linear-gradient(135deg, var(--panel), var(--panel-2)); border: 1px solid var(--line); border-radius: 18px; padding: 40px; text-align: center; }
+  .contact p { color: var(--muted); max-width: 620px; margin: 0 auto 24px; }
+  .contact .cta { justify-content: center; }
+
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; text-align: center; }
+
+  @media (max-width: 860px) {
+    .grid3, .skills { grid-template-columns: 1fr; }
+    .projects { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    nav ul { display: none; }
+    header.hero { padding: 56px 0 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">milan.adhikari<span style="color:var(--accent)">()</span></a>
+    <ul>
+      <li><a href="#work">Case studies</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker"><span class="dot" aria-hidden="true"></span>Open to remote roles: US, Australia and worldwide · full-time, contract or EOR</div>
+    <h1>Milan Adhikari<br><span class="grad">Senior Backend Engineer</span></h1>
+    <p class="lede">I build production Go services on AWS that have to be correct: e-commerce and warehouse integrations, worker payout systems,
+      and the data pipelines behind them. Lately I've also been building AI-powered backends. 7+ years of owning services from design to on-call.</p>
+    <div class="cta">
+      <a class="btn primary" href="assets/Milan_Adhikari_Resume.pdf" download>Download resume</a>
+      <a class="btn" href="mailto:meelantech@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/milan-adhikari-544824167" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/milan604" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>7+ yrs</b><span>Shipping production backends</span></div>
+      <div class="stat"><b>Go</b><span>Main language since 2019</span></div>
+      <div class="stat"><b>4</b><span>Commerce platforms integrated (Shopify, Salla, Zid, Ikas)</span></div>
+      <div class="stat"><b>UTC+5:45</b><span>Overlaps with US and Australian hours</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <h2><span class="num">01</span>Case studies</h2>
+    <p class="sub">The problem, how I approached it, and what changed as a result.</p>
+
+    <article class="case">
+      <div class="case-head"><h3>Reliable multi-channel order and inventory sync</h3><span class="when">2025 – 2026</span></div>
+      <div class="org">Omniful · SaaS order and warehouse management (OMS/WMS)</div>
+      <div class="grid3">
+        <div class="block"><h4>Problem</h4><p>Merchants sell on several storefronts at once. Each platform has its own API, its own auth and its own ways of failing, and orders and inventory have to match the warehouse system exactly. When a sync fails silently, stock oversells and support tickets pile up.</p></div>
+        <div class="block"><h4>Approach</h4><ul>
+          <li>Go integrations for Shopify, Salla, Zid and Ikas</li>
+          <li>Shopify OAuth and Salla V2 public-app onboarding</li>
+          <li>Sales-channel lifecycle: configuration, hub mapping, soft deletion</li>
+          <li>Structured error handling, manual re-sync, discrepancy alerts</li>
+          <li>Guards on inventory writes and external WMS reads</li></ul></div>
+        <div class="block"><h4>Outcome</h4><ul>
+          <li>Merchants connect their stores without help</li>
+          <li>Merchants see their own sync errors in reports and file-processing logs</li>
+          <li>New Relic and CloudWatch dashboards; I was on the on-call rotation for partner-integration incidents</li></ul></div>
+      </div>
+<div class="arch" aria-label="Architecture sketch">Storefronts             Integration services (Go)                 Core
+<b>Shopify</b> ─┐   webhooks   ┌─────────────────────────────┐     ┌─────────┐
+<b>Salla</b>   ─┼──── + ──────▶│ auth · mapping · re-sync    │────▶│   OMS   │
+<b>Zid</b>     ─┤   polling    │ error model · discrepancy   │     ├─────────┤
+<b>Ikas</b>    ─┘              │ alerts · write guards       │◀───▶│   WMS   │
+                         └──────────┬──────────────────┘     └─────────┘
+                       PostgreSQL · Redis · New Relic / CloudWatch</div>
+      <div class="tags"><span class="tag">Go</span><span class="tag">AWS</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">OAuth 2.0</span><span class="tag">Webhooks</span><span class="tag">New Relic</span></div>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Re-architecting payouts for a global workforce</h3><span class="when">2019 – 2025</span></div>
+      <div class="org">CloudFactory · Managed workforce for AI data labeling</div>
+      <div class="grid3">
+        <div class="block"><h4>Problem</h4><p>A global remote workforce is paid hourly, per piece or by performance. The payout pipeline depended on a legacy time-entry system and had to move to a new platform of approved time entries without a single wrong payment.</p></div>
+        <div class="block"><h4>Approach</h4><ul>
+          <li>Redesigned payout workflows for all three pay models</li>
+          <li>Adjustment handling, work-stream whitelisting, payslip changes</li>
+          <li>Redesigned DocumentDB access patterns for recurring runs</li>
+          <li>Shared Go packages and DocumentDB utilities</li></ul></div>
+        <div class="block"><h4>Outcome</h4><ul>
+          <li>Payouts run on the new platform's approved entries</li>
+          <li>Recurring processing became faster and more reliable</li>
+          <li>Legacy dependencies removed from the payout path</li></ul></div>
+      </div>
+      <div class="tags"><span class="tag">Go</span><span class="tag">MongoDB / DocumentDB</span><span class="tag">AWS</span><span class="tag">Payments</span><span class="tag">Data migration</span></div>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Zero-downtime search migration and a performance data platform</h3><span class="when">2021 – 2025</span></div>
+      <div class="org">CloudFactory · Workforce performance and quality</div>
+      <div class="grid3">
+        <div class="block"><h4>Problem</h4><p>Worker performance data arrived by API, file upload and manual entry. It fed quality scoring, the detection of poor performers and analytics, and the search behind it all ran on a standalone Elasticsearch cluster.</p></div>
+        <div class="block"><h4>Approach</h4><ul>
+          <li>Ingestion pipelines for API, file and manual input</li>
+          <li>Redesigned Worker Performance Profile calculations</li>
+          <li>Quality scoring and poor-performer detection for AI annotation</li>
+          <li>Sync of throughput, quality and activity data to Snowflake</li></ul></div>
+        <div class="block"><h4>Outcome</h4><ul>
+          <li><strong>Moved search from Elasticsearch to a centralized OpenSearch cluster with zero downtime</strong></li>
+          <li>Analytics teams got throughput, quality and activity scores in Snowflake</li>
+          <li>Critical monitoring alerts resolved</li></ul></div>
+      </div>
+      <div class="tags"><span class="tag">Go</span><span class="tag">OpenSearch</span><span class="tag">Elasticsearch</span><span class="tag">Snowflake</span><span class="tag">Data pipelines</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2><span class="num">02</span>Projects</h2>
+    <p class="sub">What I build outside work, mostly AI systems and platform architecture.</p>
+    <div class="projects">
+      <div class="proj"><span class="type">AI · Computer vision</span><h3>Tathyachitra: AI image forensics</h3>
+        <p>Dockerized FastAPI service that tells real images from AI-generated ones. It combines model inference with ELA, FFT and noise-pattern forensics, and is built for memory-efficient deployment with observability.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">ML inference</span><span class="tag">Docker</span></div></div>
+      <div class="proj"><span class="type">AI · Automation</span><h3>MomentMix: AI content pipeline</h3>
+        <p>End-to-end pipeline that writes scripts with an LLM, then generates images, composes video, adds text-to-speech and publishes, all in containers.</p>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">n8n</span><span class="tag">ComfyUI</span><span class="tag">Remotion</span></div></div>
+      <div class="proj"><span class="type">Platform architecture</span><h3>PrepVerse: API-first learning platform</h3>
+        <p>Go/Gin gateway in front of modular Go services and background workers, with Next.js, PostgreSQL, Redis, S3/MinIO and file scanning. Designed for 139 public endpoints and 22 worker job types.</p>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Gin</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Workers</span></div></div>
+      <div class="proj"><span class="type">SaaS architecture</span><h3>Multi-tenant SaaS platform</h3>
+        <p>Multi-tenant platform with tenant isolation, role-based access control and an extensible template and plugin system.</p>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">RBAC</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2><span class="num">03</span>Skills</h2>
+    <p class="sub">The tools I use in production.</p>
+    <div class="skills">
+      <div class="skill"><h3>Backend</h3><div class="tags"><span class="tag">Go</span><span class="tag">Gin</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">REST</span><span class="tag">Microservices</span><span class="tag">OAuth 2.0</span></div></div>
+      <div class="skill"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">AWS ECS</span><span class="tag">Lambda</span><span class="tag">RDS</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">S3</span><span class="tag">CloudFormation</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div></div>
+      <div class="skill"><h3>Data &amp; messaging</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">DocumentDB</span><span class="tag">Redis</span><span class="tag">OpenSearch</span><span class="tag">Kafka</span><span class="tag">Snowflake</span></div></div>
+      <div class="skill"><h3>Reliability</h3><div class="tags"><span class="tag">Observability</span><span class="tag">New Relic</span><span class="tag">CloudWatch</span><span class="tag">On-call</span><span class="tag">Zero-downtime migrations</span><span class="tag">TDD</span><span class="tag">OWASP</span></div></div>
+      <div class="skill"><h3>AI / LLM</h3><div class="tags"><span class="tag">LLM APIs</span><span class="tag">Inference services</span><span class="tag">n8n</span><span class="tag">ComfyUI</span><span class="tag">Image forensics</span></div></div>
+      <div class="skill"><h3>Ways of working</h3><div class="tags"><span class="tag">System design</span><span class="tag">Code review</span><span class="tag">Mentoring</span><span class="tag">Backlog refinement</span><span class="tag">Remote-first</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2><span class="num">04</span>Experience</h2>
+    <p class="sub">The short version. The <a href="assets/Milan_Adhikari_Resume.pdf">resume</a> has the details.</p>
+    <ul class="timeline">
+      <li><div class="t">Jun 2025 – May 2026</div><div class="r">Senior Software Engineer · Omniful</div></li>
+      <li><div class="t">2023 – May 2025</div><div class="r">Senior Software Engineer · CloudFactory</div></li>
+      <li><div class="t">2021 – 2023</div><div class="r">Software Engineer · CloudFactory</div></li>
+      <li><div class="t">2019 – 2021</div><div class="r">Associate Software Engineer · CloudFactory</div></li>
+      <li><div class="t">2014 – 2018</div><div class="r">B.E. Computer Engineering · Khwopa Engineering College</div></li>
+    </ul>
+    <p class="sub" style="margin-top:8px">Certification: <strong style="color:var(--text)">Google Cloud Professional Data Engineer</strong></p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's talk</h2>
+      <p>I'm looking for senior backend, platform or AI-infrastructure roles on remote-first teams. I work well with US and Australian teams, and I'm happy to work full-time, on contract or through an employer of record.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:meelantech@gmail.com">meelantech@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/milan-adhikari-544824167" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/milan604" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Milan Adhikari · Nepal · Remote worldwide</footer>
+</body>
+</html>

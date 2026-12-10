@@ -1,0 +1,28 @@
+# Milan Adhikari — Engineering Portfolio
+
+Senior Backend Engineer · Go · Distributed Systems · AWS · AI/LLM integrations
+
+7+ years of building production Go services on AWS: commerce and warehouse integrations, worker payout systems, data pipelines and AI-powered backends. Open to remote roles in the US, Australia and worldwide, as full-time, contract or EOR.
+
+- 📄 [Resume (PDF)](assets/Milan_Adhikari_Resume.pdf)
+- 💼 [LinkedIn](https://linkedin.com/in/milan-adhikari-544824167)
+- ✉️ meelantech@gmail.com
+
+## Case studies
+
+| Project | Company | Stack | Highlights |
+|---|---|---|---|
+| Multi-channel order and inventory sync | Omniful | Go, AWS, PostgreSQL, Redis | Shopify, Salla, Zid and Ikas integrations; OAuth onboarding; re-sync, discrepancy alerts, write guards |
+| Payout re-architecture | CloudFactory | Go, DocumentDB, AWS | Hourly, piece-rate and performance pay moved to the new time-entry platform |
+| Search migration and performance data | CloudFactory | Go, OpenSearch, Snowflake | Elasticsearch to OpenSearch with **zero downtime**; quality scoring; Snowflake sync |
+
+## Projects
+
+- **Tathyachitra**: tells real images from AI-generated ones (FastAPI, ML inference, ELA/FFT forensics)
+- **MomentMix**: AI content pipeline (LLMs, n8n, ComfyUI, Remotion)
+- **PrepVerse**: API-first learning platform (Go/Gin, workers, PostgreSQL, Redis)
+- **Multi-tenant SaaS**: tenant isolation, RBAC, plugin system (Go, Next.js)
+
+## About this site
+
+A single static `index.html` with no build step, no dependencies and no tracking. GitHub Pages serves it from the `main` branch root.
