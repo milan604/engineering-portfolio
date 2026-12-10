@@ -19,10 +19,12 @@ Senior Backend Engineer · Go · Distributed Systems · AWS · AI/LLM integratio
 
 ## Projects
 
+- **[MomentMaker](https://momentmaker.pro)**: AI SaaS that turns long videos into captioned short clips. LLM moment judging, speaker framing, GPU workers (Python, FastAPI, PyTorch, Temporal, Next.js, RunPod)
+- **Medora**: pharmacy management app that works offline, with AI that reads bills and prescriptions from photos (TypeScript, React, Electron, Cloudflare Workers, D1)
+- **[core-lab](https://github.com/milan604/core-lab)**: open-source Go foundation for production services (auth, authz, outbox, jobs, observability)
+- **[TrustPIN](https://github.com/milan604/TrustPIN)**: encrypted 2FA code manager with terminal and web dashboards (Go)
 - **Tathyachitra**: tells real images from AI-generated ones (FastAPI, ML inference, ELA/FFT forensics)
-- **MomentMix**: AI content pipeline (LLMs, n8n, ComfyUI, Remotion)
 - **PrepVerse**: API-first learning platform (Go/Gin, workers, PostgreSQL, Redis)
-- **Multi-tenant SaaS**: tenant isolation, RBAC, plugin system (Go, Next.js)
 
 ## About this site
 

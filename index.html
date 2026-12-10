@@ -127,7 +127,7 @@
     <div class="kicker"><span class="dot" aria-hidden="true"></span>Open to remote roles: US, Australia and worldwide · full-time, contract or EOR</div>
     <h1>Milan Adhikari<br><span class="grad">Senior Backend Engineer</span></h1>
     <p class="lede">I build production Go services on AWS that have to be correct: e-commerce and warehouse integrations, worker payout systems,
-      and the data pipelines behind them. Lately I've also been building AI-powered backends. 7+ years of owning services from design to on-call.</p>
+      and the data pipelines behind them. Lately I've been building AI products such as <a href="#projects">MomentMaker</a>, which turns long videos into short clips using LLMs. 7+ years of owning services from design to on-call.</p>
     <div class="cta">
       <a class="btn primary" href="assets/Milan_Adhikari_Resume.pdf" download>Download resume</a>
       <a class="btn" href="mailto:meelantech@gmail.com">Email me</a>
@@ -215,20 +215,49 @@
 <section id="projects">
   <div class="wrap">
     <h2><span class="num">02</span>Projects</h2>
-    <p class="sub">What I build outside work, mostly AI systems and platform architecture.</p>
+    <p class="sub">Products I've designed and built, from AI video processing to offline-first apps and open-source Go.</p>
+
+    <article class="case">
+      <div class="case-head"><h3>MomentMaker: AI that turns long videos into short clips</h3><span class="when">2026 · SaaS · <a href="https://momentmaker.pro" rel="noopener">momentmaker.pro</a></span></div>
+      <div class="org">Multi-user SaaS · Python, FastAPI, PyTorch, Next.js, MongoDB, Redis, MinIO, EC2 + RunPod GPUs</div>
+      <div class="grid3">
+        <div class="block"><h4>What it does</h4><p>You upload a podcast, interview or talk. MomentMaker transcribes it, finds the moments that make sense on their own, frames the active speaker, and renders captioned vertical shorts ready to post.</p></div>
+        <div class="block"><h4>How the AI works</h4><ul>
+          <li><b>Conversation map:</b> every sentence is labelled (question, answer, claim, story, payoff) and the talk is split into topics</li>
+          <li><b>Context repair:</b> clip edges move by whole sentences so each clip starts and ends on a complete thought</li>
+          <li><b>LLM judging:</b> an LLM scores each clip, combined with speech, loudness and structure signals; a second model plays a first-time viewer and rejects clips it can't follow</li></ul></div>
+        <div class="block"><h4>Engineering</h4><ul>
+          <li>Durable stage worker (ingest → transcribe → moments → render) with Temporal; GPU stages on RunPod, optional Modal</li>
+          <li>Speaker framing with YOLO and tracking; FFmpeg/NVENC rendering</li>
+          <li>Every export is checked automatically (A/V sync, black frames, captions) and re-rendered if it fails</li>
+          <li>Passkeys and Google sign-in, workspace roles, usage quotas, billing, OWASP audit</li></ul></div>
+      </div>
+<div class="arch" aria-label="MomentMaker architecture sketch">Next.js studio ──▶ <b>FastAPI</b> (auth · projects · billing · quotas) ──▶ MongoDB · Redis
+                                 │
+                                 ▼
+                     <b>Durable worker</b> (Temporal)          MinIO / S3 (live media, EC2)
+       ingest → Deepgram transcript → conversation map → candidates
+       → context repair → LLM judge + screening room → speaker framing
+       → FFmpeg/NVENC render → export QA ──▶ <b>RunPod GPU</b> stages</div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PyTorch</span><span class="tag">YOLO</span><span class="tag">LLMs (OpenRouter)</span><span class="tag">Deepgram</span><span class="tag">Temporal</span><span class="tag">FFmpeg</span><span class="tag">Next.js</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">RunPod</span><span class="tag">AWS EC2</span></div>
+    </article>
+
     <div class="projects">
+      <div class="proj"><span class="type">AI · Offline-first app</span><h3>Medora: pharmacy management</h3>
+        <p>Pharmacy software that keeps working with no internet. It runs as a Windows/macOS/Linux desktop app and in the browser, and syncs through a single Cloudflare Worker with D1 storage. Includes point of sale, batch and expiry tracking, an append-only stock ledger and 5 staff roles. <b>AI features:</b> it reads supplier bills, medicine cartons and prescriptions from photos (a person reviews everything before it's saved), and answers staff questions using the pharmacy's own records.</p>
+        <div class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Electron</span><span class="tag">Cloudflare Workers</span><span class="tag">D1</span><span class="tag">IndexedDB sync</span><span class="tag">Vision LLMs</span></div></div>
+      <div class="proj"><span class="type">Open source · Go</span><h3><a href="https://github.com/milan604/core-lab" rel="noopener">core-lab: Go platform foundation ↗</a></h3>
+        <p>Shared Go library for building production backend services the same way every time. It covers service startup, token checks and access control, tenant context, an event outbox, background jobs, quotas, runtime config, audit logs and observability, in 27 focused packages.</p>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Auth / AuthZ</span><span class="tag">Outbox pattern</span><span class="tag">PostgreSQL</span><span class="tag">Observability</span><span class="tag">Multi-tenant</span></div></div>
+      <div class="proj"><span class="type">Open source · Go · Security</span><h3><a href="https://github.com/milan604/TrustPIN" rel="noopener">TrustPIN: encrypted 2FA code manager ↗</a></h3>
+        <p>Keeps two-factor (TOTP) codes in an encrypted local store, with a live terminal dashboard and a local web dashboard. It imports accounts from QR codes, including Google Authenticator exports, and audits them for weak or duplicated secrets. Install with <code>go install</code>.</p>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Cobra</span><span class="tag">Encryption</span><span class="tag">TOTP</span><span class="tag">CLI / TUI</span></div></div>
       <div class="proj"><span class="type">AI · Computer vision</span><h3>Tathyachitra: AI image forensics</h3>
         <p>Dockerized FastAPI service that tells real images from AI-generated ones. It combines model inference with ELA, FFT and noise-pattern forensics, and is built for memory-efficient deployment with observability.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">ML inference</span><span class="tag">Docker</span></div></div>
-      <div class="proj"><span class="type">AI · Automation</span><h3>MomentMix: AI content pipeline</h3>
-        <p>End-to-end pipeline that writes scripts with an LLM, then generates images, composes video, adds text-to-speech and publishes, all in containers.</p>
-        <div class="tags"><span class="tag">LLMs</span><span class="tag">n8n</span><span class="tag">ComfyUI</span><span class="tag">Remotion</span></div></div>
       <div class="proj"><span class="type">Platform architecture</span><h3>PrepVerse: API-first learning platform</h3>
         <p>Go/Gin gateway in front of modular Go services and background workers, with Next.js, PostgreSQL, Redis, S3/MinIO and file scanning. Designed for 139 public endpoints and 22 worker job types.</p>
         <div class="tags"><span class="tag">Go</span><span class="tag">Gin</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Workers</span></div></div>
-      <div class="proj"><span class="type">SaaS architecture</span><h3>Multi-tenant SaaS platform</h3>
-        <p>Multi-tenant platform with tenant isolation, role-based access control and an extensible template and plugin system.</p>
-        <div class="tags"><span class="tag">Go</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">RBAC</span></div></div>
     </div>
   </div>
 </section>
@@ -239,10 +268,10 @@
     <p class="sub">The tools I use in production.</p>
     <div class="skills">
       <div class="skill"><h3>Backend</h3><div class="tags"><span class="tag">Go</span><span class="tag">Gin</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">REST</span><span class="tag">Microservices</span><span class="tag">OAuth 2.0</span></div></div>
-      <div class="skill"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">AWS ECS</span><span class="tag">Lambda</span><span class="tag">RDS</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">S3</span><span class="tag">CloudFormation</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div></div>
+      <div class="skill"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">AWS ECS</span><span class="tag">Lambda</span><span class="tag">RDS</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">S3</span><span class="tag">CloudFormation</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Cloudflare Workers</span><span class="tag">Temporal</span></div></div>
       <div class="skill"><h3>Data &amp; messaging</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">DocumentDB</span><span class="tag">Redis</span><span class="tag">OpenSearch</span><span class="tag">Kafka</span><span class="tag">Snowflake</span></div></div>
       <div class="skill"><h3>Reliability</h3><div class="tags"><span class="tag">Observability</span><span class="tag">New Relic</span><span class="tag">CloudWatch</span><span class="tag">On-call</span><span class="tag">Zero-downtime migrations</span><span class="tag">TDD</span><span class="tag">OWASP</span></div></div>
-      <div class="skill"><h3>AI / LLM</h3><div class="tags"><span class="tag">LLM APIs</span><span class="tag">Inference services</span><span class="tag">n8n</span><span class="tag">ComfyUI</span><span class="tag">Image forensics</span></div></div>
+      <div class="skill"><h3>AI / LLM</h3><div class="tags"><span class="tag">LLM pipelines</span><span class="tag">LLM-as-judge</span><span class="tag">Vision LLMs</span><span class="tag">OpenRouter</span><span class="tag">PyTorch</span><span class="tag">YOLO</span><span class="tag">Deepgram</span><span class="tag">GPU workers (RunPod, Modal)</span></div></div>
       <div class="skill"><h3>Ways of working</h3><div class="tags"><span class="tag">System design</span><span class="tag">Code review</span><span class="tag">Mentoring</span><span class="tag">Backlog refinement</span><span class="tag">Remote-first</span></div></div>
     </div>
   </div>
